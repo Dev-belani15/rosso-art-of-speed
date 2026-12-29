@@ -1,5 +1,7 @@
 # ROSSO — The Art of Speed
 
+[![Build and checks](https://github.com/Dev-belani15/rosso-art-of-speed/actions/workflows/ci.yml/badge.svg)](https://github.com/Dev-belani15/rosso-art-of-speed/actions/workflows/ci.yml)
+
 **An interactive cinematic tribute to the Porsche 550 Spyder.**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white) ![Scroll Animation](https://img.shields.io/badge/Scroll--Driven-Motion-DA3B2D) ![Static](https://img.shields.io/badge/Static-No_backend-2ea44f)
@@ -44,3 +46,7 @@ Deploy the extracted files to a static host that supports MP4 byte-range request
 The six silent films are digital interpretations made with Google Flow. The repository's V10 media has modified visible generation marks. Archival photography credits and license links appear in the page footer. ROSSO is an independent creative portfolio project, not an official Porsche website.
 
 Created by [Dev Belani](https://github.com/Dev-belani15).
+
+## Project guidelines
+
+[Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md)
